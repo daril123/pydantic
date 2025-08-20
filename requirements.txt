@@ -1,0 +1,81 @@
+# ================================
+# DEPENDENCIAS CORE DEL SISTEMA
+# ================================
+
+# Validación de datos y modelos
+pydantic>=2.5.0
+
+# API de Google Gemini para IA
+google-generativeai>=0.3.2
+
+# Bot de Telegram
+python-telegram-bot>=20.7
+
+# ================================
+# PROCESAMIENTO DE DOCUMENTOS
+# ================================
+
+# Lectura de PDFs
+pypdf>=3.17.0
+
+# Generación de documentos Word
+python-docx>=1.1.0
+
+# Procesamiento de Excel y CSV (ACTUALIZADO)
+pandas>=2.1.0
+openpyxl>=3.1.0
+
+# ================================
+# SOPORTE PARA ARCHIVOS COMPRIMIDOS
+# ================================
+
+# Archivos RAR
+rarfile>=4.1
+
+# Archivos 7Z
+py7zr>=0.20.0
+
+# ZIP está incluido en Python (zipfile)
+
+# ================================
+# UTILIDADES Y CONFIGURACIÓN
+# ================================
+
+# Manejo de variables de entorno
+python-dotenv>=1.0.0
+
+# Manejo de rutas (Python 3.8+ compatibility)
+pathlib2>=2.3.7; python_version<"3.9"
+
+# ================================
+# DEPENDENCIAS PARA PROCESAMIENTO CSV
+# ================================
+
+# Numpy para operaciones numéricas en CSV
+numpy>=1.24.0
+
+# Charset detection para CSVs con encoding problemático
+chardet>=5.0.0
+
+# ================================
+# DEPENDENCIAS OPCIONALES
+# ================================
+
+# Para gráficos y visualizaciones (si se implementa)
+# matplotlib>=3.7.0
+
+# ================================
+# DEPENDENCIAS DE DESARROLLO (Comentadas)
+# ================================
+
+# Testing
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+
+# Formateo de código
+# black>=23.0.0
+# isort>=5.12.0
+
+# Linting
+# flake8>=6.0.0
+# mypy>=1.5.0
